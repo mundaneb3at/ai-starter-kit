@@ -281,11 +281,6 @@ Separate repos from the same GitHub account. None of them is needed to use the k
 - [**AI Courier**](https://github.com/mundaneb3at/ai-courier) — lets two people's AI assistants
   exchange notes without prompt injection: a quarantined reader with no tools, a validator,
   human-signed sends and a canary that tests itself. Windows / PowerShell.
-- [**panel-kit**](https://github.com/mundaneb3at/panel-kit) — a terminal status board for
-  Windows + PowerShell, driven by one manifest file, no dependencies.
-- [**agent-ops-playbook**](https://github.com/mundaneb3at/agent-ops-playbook) — a written
-  doctrine for running many AI agents with budgets, verification gates, contract templates and a
-  failure ledger.
 - [**sim-maker-kit**](https://github.com/mundaneb3at/sim-maker-kit) — build offline study
   simulations with Learn, Explore and Practice modes (the example project in the phase ladder).
 
