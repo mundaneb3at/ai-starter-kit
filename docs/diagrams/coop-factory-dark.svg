@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" class="cf" role="img" shape-rendering="geometricPrecision">
+<title>Co-op Mass Application Factory</title>
+<desc>Static diagram: five bays (intake, refinery, ammo depot, assembly, fire control) joined by one conveyor, with a closed six-arrow AMMO.md fill-up loop. No automatic sending.</desc>
+<style>
+.cf text{font-family:'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif}
+.cf .ttl{font-size:30px;font-weight:700}
+.cf .sub{font-size:14px}
+.cf .bt{font-size:17px;font-weight:700}
+.cf .bs{font-size:13px}
+.cf .lb{font-size:15px;font-weight:600}
+.cf .lb2{font-size:14px;font-weight:600}
+.cf .sm{font-size:13px}
+.cf .nm{font-size:13px;font-weight:700}
+.cf .bd{font-size:15px;font-weight:700}
+.cf .st{font-size:18px;font-weight:700}
+.cf .big{font-size:22px;font-weight:700}
+</style>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#0c0f13"/>
+<text x="40" y="54" class="ttl" fill="#e7ecf3">Co-op Mass Application Factory</text>
+<text x="40" y="80" class="sub" fill="#94a3b5">Five bays, one conveyor, one closed AMMO.md loop. Nothing leaves without a human.</text>
+<text x="1560" y="44" class="sm" fill="#94a3b5" text-anchor="end">STATIC SVG - NO JS - NO EXTERNAL ASSETS</text>
+<text x="1560" y="64" class="sm" fill="#94a3b5" text-anchor="end">public-safe - no personal data</text>
+<line x1="40" y1="96" x2="1560" y2="96" stroke="#2e3745" stroke-width="1"/>
+<rect x="40" y="112" width="288" height="548" rx="10" fill="#141920" stroke="#2e3745" stroke-width="1"/>
+<rect x="40" y="120" width="272" height="54" rx="6" fill="#7d9bc4" fill-opacity="0.12"/>
+<rect x="54" y="128" width="36" height="36" rx="8" fill="#7d9bc4" stroke="#7d9bc4" stroke-width="1.2" fill-opacity="0.18"/>
+<text x="72" y="152" class="bd" fill="#7d9bc4" text-anchor="middle">01</text>
+<text x="100" y="146" class="bt" fill="#e7ecf3">A - INTAKE</text>
+<text x="100" y="166" class="bs" fill="#94a3b5">raw to evidence</text>
+<line x1="52" y1="184" x2="316" y2="184" stroke="#2e3745" stroke-width="1"/>
+<rect x="348" y="112" width="288" height="548" rx="10" fill="#141920" stroke="#2e3745" stroke-width="1"/>
+<rect x="348" y="120" width="272" height="54" rx="6" fill="#8693a6" fill-opacity="0.12"/>
+<rect x="362" y="128" width="36" height="36" rx="8" fill="#8693a6" stroke="#8693a6" stroke-width="1.2" fill-opacity="0.18"/>
+<text x="380" y="152" class="bd" fill="#8693a6" text-anchor="middle">02</text>
+<text x="408" y="146" class="bt" fill="#e7ecf3">B - REFINERY</text>
+<text x="408" y="166" class="bs" fill="#94a3b5">extract, dedupe, tag, screen</text>
+<line x1="360" y1="184" x2="624" y2="184" stroke="#2e3745" stroke-width="1"/>
+<rect x="656" y="112" width="288" height="548" rx="10" fill="#141920" stroke="#2e3745" stroke-width="1"/>
+<rect x="656" y="120" width="272" height="54" rx="6" fill="#8693a6" fill-opacity="0.12"/>
+<rect x="670" y="128" width="36" height="36" rx="8" fill="#8693a6" stroke="#8693a6" stroke-width="1.2" fill-opacity="0.18"/>
+<text x="688" y="152" class="bd" fill="#8693a6" text-anchor="middle">03</text>
+<text x="716" y="146" class="bt" fill="#e7ecf3">C - AMMO DEPOT</text>
+<text x="716" y="166" class="bs" fill="#94a3b5">append-only memory</text>
+<line x1="668" y1="184" x2="932" y2="184" stroke="#2e3745" stroke-width="1"/>
+<rect x="964" y="112" width="288" height="548" rx="10" fill="#141920" stroke="#2e3745" stroke-width="1"/>
+<rect x="964" y="120" width="272" height="54" rx="6" fill="#8693a6" fill-opacity="0.12"/>
+<rect x="978" y="128" width="36" height="36" rx="8" fill="#8693a6" stroke="#8693a6" stroke-width="1.2" fill-opacity="0.18"/>
+<text x="996" y="152" class="bd" fill="#8693a6" text-anchor="middle">04</text>
+<text x="1024" y="146" class="bt" fill="#e7ecf3">D - ASSEMBLY</text>
+<text x="1024" y="166" class="bs" fill="#94a3b5">assemble per application</text>
+<line x1="976" y1="184" x2="1240" y2="184" stroke="#2e3745" stroke-width="1"/>
+<rect x="1272" y="112" width="288" height="548" rx="10" fill="#141920" stroke="#2e3745" stroke-width="1"/>
+<rect x="1272" y="120" width="272" height="54" rx="6" fill="#cf8a62" fill-opacity="0.12"/>
+<rect x="1286" y="128" width="36" height="36" rx="8" fill="#cf8a62" stroke="#cf8a62" stroke-width="1.2" fill-opacity="0.18"/>
+<text x="1304" y="152" class="bd" fill="#cf8a62" text-anchor="middle">05</text>
+<text x="1332" y="146" class="bt" fill="#e7ecf3">E - FIRE CONTROL</text>
+<text x="1332" y="166" class="bs" fill="#94a3b5">human-approved dispatch</text>
+<line x1="1284" y1="184" x2="1548" y2="184" stroke="#2e3745" stroke-width="1"/>
+<rect x="56" y="202" width="256" height="116" rx="8" fill="#1a212a" stroke="#2e3745" stroke-width="1.5"/>
+<rect x="56" y="202" width="4" height="116" rx="2" fill="#7d9bc4"/>
+<text x="72" y="240" class="lb" fill="#e7ecf3">Transcript Bin</text>
+<text x="72" y="262" class="sm" fill="#94a3b5">course + work notes</text>
+<rect x="262" y="220" width="34" height="42" rx="3" fill="none" stroke="#7d9bc4" stroke-width="1.2" stroke-opacity="0.55"/>
+<line x1="268" y1="232" x2="290" y2="232" stroke="#7d9bc4" stroke-width="1.2" stroke-opacity="0.55"/>
+<line x1="268" y1="241" x2="290" y2="241" stroke="#7d9bc4" stroke-width="1.2" stroke-opacity="0.55"/>
+<line x1="268" y1="250" x2="290" y2="250" stroke="#7d9bc4" stroke-width="1.2" stroke-opacity="0.55"/>
+<rect x="56" y="342" width="256" height="116" rx="8" fill="#1a212a" stroke="#2e3745" stroke-width="1.5"/>
+<rect x="56" y="342" width="4" height="116" rx="2" fill="#7d9bc4"/>
+<text x="72" y="380" class="lb" fill="#e7ecf3">Evidence Bag</text>
+<text x="72" y="402" class="sm" fill="#94a3b5">appended, never edited</text>
+<rect x="262" y="360" width="34" height="42" rx="3" fill="none" stroke="#7d9bc4" stroke-width="1.2" stroke-opacity="0.55"/>
+<line x1="268" y1="372" x2="290" y2="372" stroke="#7d9bc4" stroke-width="1.2" stroke-opacity="0.55"/>
+<line x1="268" y1="381" x2="290" y2="381" stroke="#7d9bc4" stroke-width="1.2" stroke-opacity="0.55"/>
+<line x1="268" y1="390" x2="290" y2="390" stroke="#7d9bc4" stroke-width="1.2" stroke-opacity="0.55"/>
+<rect x="56" y="482" width="256" height="116" rx="8" fill="#1a212a" stroke="#2e3745" stroke-width="1.5"/>
+<rect x="56" y="482" width="4" height="116" rx="2" fill="#7d9bc4"/>
+<text x="72" y="520" class="lb" fill="#e7ecf3">Receipt Shelf</text>
+<text x="72" y="542" class="sm" fill="#94a3b5">path:line proof per claim</text>
+<rect x="262" y="500" width="34" height="42" rx="3" fill="none" stroke="#7d9bc4" stroke-width="1.2" stroke-opacity="0.55"/>
+<line x1="268" y1="512" x2="290" y2="512" stroke="#7d9bc4" stroke-width="1.2" stroke-opacity="0.55"/>
+<line x1="268" y1="521" x2="290" y2="521" stroke="#7d9bc4" stroke-width="1.2" stroke-opacity="0.55"/>
+<line x1="268" y1="530" x2="290" y2="530" stroke="#7d9bc4" stroke-width="1.2" stroke-opacity="0.55"/>
+<path d="M 184 318 L 184 335" fill="none" stroke="#7d9bc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polygon points="184,342 180.2,335 187.8,335" fill="#7d9bc4"/>
+<path d="M 184 458 L 184 475" fill="none" stroke="#7d9bc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polygon points="184,482 180.2,475 187.8,475" fill="#7d9bc4"/>
+<rect x="196" y="320" width="20" height="20" rx="10" fill="#0c0f13" stroke="#7d9bc4" stroke-width="1.3"/><text x="206" y="334" class="nm" fill="#7d9bc4" text-anchor="middle">1</text>
+<text x="184" y="626" class="sm" fill="#94a3b5" text-anchor="middle">one file per item; nothing retyped</text>
+<path d="M 316 400 L 355 400" fill="none" stroke="#7d9bc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polygon points="362,400 355,396.2 355,403.8" fill="#7d9bc4"/>
+<rect x="328" y="368" width="20" height="20" rx="10" fill="#0c0f13" stroke="#7d9bc4" stroke-width="1.3"/><text x="338" y="382" class="nm" fill="#7d9bc4" text-anchor="middle">2</text>
+<rect x="364" y="202" width="256" height="78" rx="8" fill="#1a212a" stroke="#2e3745" stroke-width="1.5"/>
+<text x="378" y="232" class="lb" fill="#e7ecf3">Extractor</text>
+<text x="378" y="254" class="sm" fill="#94a3b5">pulls path:line receipt</text>
+<path d="M 492 280 L 492 293" fill="none" stroke="#7d9bc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polygon points="492,300 488.2,293 495.8,293" fill="#7d9bc4"/>
+<polygon points="376,300 608,300 528,386 456,386" fill="#1a212a" stroke="#2e3745" stroke-width="1.5"/>
+<text x="492" y="332" class="lb" fill="#e7ecf3" text-anchor="middle">Dedupe Funnel</text>
+<path d="M 492 386 L 492 399" fill="none" stroke="#7d9bc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polygon points="492,406 488.2,399 495.8,399" fill="#7d9bc4"/>
+<text x="500" y="398" class="sm" fill="#94a3b5">unique rows only</text>
+<rect x="364" y="406" width="256" height="78" rx="8" fill="#1a212a" stroke="#2e3745" stroke-width="1.5"/>
+<text x="378" y="436" class="lb" fill="#e7ecf3">Claim Tagger</text>
+<text x="378" y="458" class="sm" fill="#94a3b5">tag skill + evidence</text>
+<path d="M 492 484 L 492 497" fill="none" stroke="#7d9bc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polygon points="492,504 488.2,497 495.8,497" fill="#7d9bc4"/>
+<text x="500" y="500" class="sm" fill="#94a3b5">one row per claim</text>
+<rect x="364" y="504" width="256" height="110" rx="8" fill="#1a212a" stroke="#8693a6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="378" y="532" class="lb" fill="#e7ecf3">Privacy Screen</text>
+<text x="378" y="552" class="sm" fill="#94a3b5">personal data filtered out</text>
+<rect x="378" y="564" width="104" height="32" rx="6" fill="#8693a6" stroke="#8693a6" stroke-width="1.2" fill-opacity="0.12"/>
+<text x="430" y="585" class="sm" fill="#e7ecf3" text-anchor="middle">block: PII</text>
+<rect x="492" y="564" width="116" height="32" rx="6" fill="#8693a6" stroke="#8693a6" stroke-width="1.2" fill-opacity="0.12"/>
+<text x="550" y="585" class="sm" fill="#e7ecf3" text-anchor="middle">pass: claims</text>
+<path d="M 620 580 L 646 580 L 646 566 L 787 566" fill="none" stroke="#7d9bc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polygon points="794,566 787,562.2 787,569.8" fill="#7d9bc4"/>
+<rect x="636" y="534" width="20" height="20" rx="10" fill="#0c0f13" stroke="#8693a6" stroke-width="1.3"/><text x="646" y="548" class="nm" fill="#8693a6" text-anchor="middle">3</text>
+<rect x="668" y="202" width="94" height="300" rx="8" fill="#1a212a" stroke="#8693a6" stroke-width="1.5"/>
+<text x="715" y="232" class="lb" fill="#8693a6" text-anchor="middle">AMMO.md</text>
+<text x="715" y="250" class="sm" fill="#94a3b5" text-anchor="middle">claim log</text>
+<line x1="680" y1="268" x2="750" y2="268" stroke="#8693a6" stroke-width="1.1" stroke-opacity="0.45"/>
+<line x1="680" y1="293" x2="750" y2="293" stroke="#8693a6" stroke-width="1.1" stroke-opacity="0.45"/>
+<line x1="680" y1="318" x2="750" y2="318" stroke="#8693a6" stroke-width="1.1" stroke-opacity="0.45"/>
+<line x1="680" y1="343" x2="750" y2="343" stroke="#8693a6" stroke-width="1.1" stroke-opacity="0.45"/>
+<line x1="680" y1="368" x2="750" y2="368" stroke="#8693a6" stroke-width="1.1" stroke-opacity="0.45"/>
+<line x1="680" y1="393" x2="750" y2="393" stroke="#8693a6" stroke-width="1.1" stroke-opacity="0.45"/>
+<line x1="680" y1="418" x2="750" y2="418" stroke="#8693a6" stroke-width="1.1" stroke-opacity="0.45"/>
+<line x1="680" y1="443" x2="750" y2="443" stroke="#8693a6" stroke-width="1.1" stroke-opacity="0.45"/>
+<line x1="680" y1="468" x2="750" y2="468" stroke="#8693a6" stroke-width="1.1" stroke-opacity="0.45"/>
+<text x="715" y="520" class="sm" fill="#94a3b5" text-anchor="middle">one tick per claim</text>
+<path d="M 796 308 V 362 A 70 8 0 0 0 936 362 V 308 Z" fill="#1a212a"/>
+<path d="M 796 308 V 362 A 70 8 0 0 0 936 362 V 308" fill="none" stroke="#8693a6" stroke-width="1.5"/>
+<path d="M 796 330 A 70 8 0 0 0 936 330" fill="none" stroke="#8693a6" stroke-width="1.1" stroke-opacity="0.35"/>
+<ellipse cx="866" cy="308" rx="70" ry="8" fill="#141920" stroke="#8693a6" stroke-width="1.5"/>
+<text x="866" y="388" class="sm" fill="#94a3b5" text-anchor="middle">Outcome Telemetry</text>
+<path d="M 796 412 V 466 A 70 8 0 0 0 936 466 V 412 Z" fill="#1a212a"/>
+<path d="M 796 412 V 466 A 70 8 0 0 0 936 466 V 412" fill="none" stroke="#8693a6" stroke-width="1.5"/>
+<path d="M 796 434 A 70 8 0 0 0 936 434" fill="none" stroke="#8693a6" stroke-width="1.1" stroke-opacity="0.35"/>
+<ellipse cx="866" cy="412" rx="70" ry="8" fill="#141920" stroke="#8693a6" stroke-width="1.5"/>
+<text x="866" y="492" class="sm" fill="#94a3b5" text-anchor="middle">Evidence Store</text>
+<path d="M 796 516 V 570 A 70 8 0 0 0 936 570 V 516 Z" fill="#1a212a"/>
+<path d="M 796 516 V 570 A 70 8 0 0 0 936 570 V 516" fill="none" stroke="#8693a6" stroke-width="1.5"/>
+<path d="M 796 538 A 70 8 0 0 0 936 538" fill="none" stroke="#8693a6" stroke-width="1.1" stroke-opacity="0.35"/>
+<ellipse cx="866" cy="516" rx="70" ry="8" fill="#141920" stroke="#8693a6" stroke-width="1.5"/>
+<text x="866" y="596" class="sm" fill="#94a3b5" text-anchor="middle">Claim Store</text>
+<path d="M 796 543 L 782 543 L 782 480 L 773 480" fill="none" stroke="#7d9bc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polygon points="766,480 773,476.2 773,483.8" fill="#7d9bc4"/>
+<rect x="772" y="452" width="20" height="20" rx="10" fill="#0c0f13" stroke="#8693a6" stroke-width="1.3"/><text x="782" y="466" class="nm" fill="#8693a6" text-anchor="middle">4</text>
+<path d="M 762 214 L 969 214" fill="none" stroke="#7d9bc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polygon points="976,214 969,210.2 969,217.8" fill="#7d9bc4"/>
+<rect x="944" y="184" width="20" height="20" rx="10" fill="#0c0f13" stroke="#8693a6" stroke-width="1.3"/><text x="954" y="198" class="nm" fill="#8693a6" text-anchor="middle">5</text>
+<rect x="980" y="202" width="124" height="92" rx="8" fill="#1a212a" stroke="#2e3745" stroke-width="1.5"/>
+<text x="992" y="242" class="lb" fill="#e7ecf3">Resume</text>
+<text x="1092" y="220" class="sm" fill="#94a3b5" text-anchor="end">JIG</text>
+<text x="992" y="266" class="sm" fill="#94a3b5">from claims</text>
+<rect x="1112" y="202" width="124" height="92" rx="8" fill="#1a212a" stroke="#2e3745" stroke-width="1.5"/>
+<text x="1124" y="242" class="lb" fill="#e7ecf3">Cover-Letter</text>
+<text x="1224" y="220" class="sm" fill="#94a3b5" text-anchor="end">JIG</text>
+<text x="1124" y="266" class="sm" fill="#94a3b5">one claim base</text>
+<line x1="1042" y1="294" x2="1042" y2="302" stroke="#8693a6" stroke-width="1.6"/>
+<line x1="1174" y1="294" x2="1174" y2="302" stroke="#8693a6" stroke-width="1.6"/>
+<path d="M 1042 302 L 1173.99 302.0" fill="none" stroke="#7d9bc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polygon points="1174,302 1173.99,301.99 1173.99,302.01" fill="#7d9bc4"/>
+<path d="M 1108 302 L 1108 313" fill="none" stroke="#7d9bc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polygon points="1108,320 1104.2,313 1111.8,313" fill="#7d9bc4"/>
+<circle cx="1108" cy="372" r="52" fill="#1a212a" stroke="#8693a6" stroke-width="1.5"/>
+<line x1="1108.0" y1="329.0" x2="1108.0" y2="323.0" stroke="#8693a6" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="1129.5" y1="334.8" x2="1132.5" y2="329.6" stroke="#8693a6" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="1145.2" y1="350.5" x2="1150.4" y2="347.5" stroke="#8693a6" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="1151.0" y1="372.0" x2="1157.0" y2="372.0" stroke="#8693a6" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="1145.2" y1="393.5" x2="1150.4" y2="396.5" stroke="#8693a6" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="1129.5" y1="409.2" x2="1132.5" y2="414.4" stroke="#8693a6" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="1108.0" y1="415.0" x2="1108.0" y2="421.0" stroke="#8693a6" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="1086.5" y1="409.2" x2="1083.5" y2="414.4" stroke="#8693a6" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="1070.8" y1="393.5" x2="1065.6" y2="396.5" stroke="#8693a6" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="1065.0" y1="372.0" x2="1059.0" y2="372.0" stroke="#8693a6" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="1070.8" y1="350.5" x2="1065.6" y2="347.5" stroke="#8693a6" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="1086.5" y1="334.8" x2="1083.5" y2="329.6" stroke="#8693a6" stroke-width="1.2" stroke-opacity="0.6"/>
+<line x1="1108" y1="372" x2="1108" y2="331" stroke="#8693a6" stroke-width="1.6"/>
+<text x="1108" y="362" class="sm" fill="#e7ecf3" text-anchor="middle">claims</text>
+<text x="1108" y="380" class="sm" fill="#e7ecf3" text-anchor="middle">used</text>
+<text x="1108" y="402" class="sm" fill="#94a3b5" text-anchor="middle">not a quota</text>
+<path d="M 1108 424 L 1108 497" fill="none" stroke="#7d9bc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polygon points="1108,504 1104.2,497 1111.8,497" fill="#7d9bc4"/>
+<rect x="980" y="508" width="256" height="124" rx="10" fill="#1a212a" stroke="#8693a6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="992" y="536" class="lb" fill="#e7ecf3">Neon Snitch</text>
+<text x="992" y="558" class="lb2" fill="#e7ecf3">De-Performative Gate</text>
+<line x1="992" y1="568" x2="1224" y2="568" stroke="#2e3745" stroke-width="1"/>
+<text x="992" y="588" class="sm" fill="#94a3b5">flags hype phrasing, AI voice</text>
+<rect x="992" y="598" width="108" height="24" rx="6" fill="#141920" stroke="#2e3745" stroke-width="1"/>
+<text x="1046" y="614" class="sm" fill="#94a3b5" text-anchor="middle">no buzzwords</text>
+<rect x="1110" y="598" width="112" height="24" rx="6" fill="#141920" stroke="#2e3745" stroke-width="1"/>
+<text x="1166" y="614" class="sm" fill="#94a3b5" text-anchor="middle">no fake metrics</text>
+<g transform="rotate(-2 1416 244)">
+<rect x="1292" y="200" width="248" height="88" rx="10" fill="none" stroke="#cf8a62" stroke-width="2.5"/>
+<rect x="1298" y="206" width="236" height="76" rx="8" fill="#1a212a" stroke="#cf8a62" stroke-width="1"/>
+<text x="1416" y="238" class="st" fill="#cf8a62" text-anchor="middle">OWNER GATE</text>
+<text x="1416" y="262" class="lb2" fill="#e7ecf3" text-anchor="middle">ZERO AUTO-SEND</text>
+</g>
+<rect x="1288" y="306" width="256" height="330" rx="10" fill="#1a212a" stroke="#2e3745" stroke-width="1.5"/>
+<text x="1300" y="330" class="sm" fill="#94a3b5">DISPATCH BOARD</text>
+<line x1="1300" y1="338" x2="1532" y2="338" stroke="#2e3745" stroke-width="1"/>
+<rect x="1296" y="350" width="240" height="58" rx="6" fill="#141920" stroke="#2e3745" stroke-width="1"/>
+<circle cx="1312" cy="379" r="5" fill="#cf8a62"/>
+<text x="1326" y="375" class="lb2" fill="#e7ecf3">queued</text>
+<text x="1326" y="394" class="sm" fill="#94a3b5">waiting for owner</text>
+<rect x="1484" y="369" width="40" height="20" rx="10" fill="#1a212a" stroke="#2e3745" stroke-width="1"/>
+<circle cx="1504" cy="379" r="3" fill="#cf8a62" fill-opacity="0.6"/>
+<rect x="1296" y="416" width="240" height="58" rx="6" fill="#141920" stroke="#2e3745" stroke-width="1"/>
+<circle cx="1312" cy="445" r="5" fill="#7d9bc4"/>
+<text x="1326" y="441" class="lb2" fill="#e7ecf3">sent</text>
+<text x="1326" y="460" class="sm" fill="#94a3b5">approved, one tap</text>
+<rect x="1484" y="435" width="40" height="20" rx="10" fill="#1a212a" stroke="#2e3745" stroke-width="1"/>
+<circle cx="1504" cy="445" r="3" fill="#7d9bc4" fill-opacity="0.6"/>
+<rect x="1296" y="482" width="240" height="58" rx="6" fill="#141920" stroke="#2e3745" stroke-width="1"/>
+<circle cx="1312" cy="511" r="5" fill="#8693a6"/>
+<text x="1326" y="507" class="lb2" fill="#e7ecf3">replied</text>
+<text x="1326" y="526" class="sm" fill="#94a3b5">interview / info</text>
+<rect x="1484" y="501" width="40" height="20" rx="10" fill="#1a212a" stroke="#2e3745" stroke-width="1"/>
+<circle cx="1504" cy="511" r="3" fill="#8693a6" fill-opacity="0.6"/>
+<rect x="1296" y="548" width="240" height="58" rx="6" fill="#141920" stroke="#2e3745" stroke-width="1"/>
+<circle cx="1312" cy="577" r="5" fill="#6b7788"/>
+<text x="1326" y="573" class="lb2" fill="#e7ecf3">rejected</text>
+<text x="1326" y="592" class="sm" fill="#94a3b5">logged as outcome</text>
+<rect x="1484" y="567" width="40" height="20" rx="10" fill="#1a212a" stroke="#2e3745" stroke-width="1"/>
+<circle cx="1504" cy="577" r="3" fill="#6b7788" fill-opacity="0.6"/>
+<text x="1416" y="626" class="sm" fill="#94a3b5" text-anchor="middle">every row needs a human tap</text>
+<path d="M 1240 384 L 1277 384" fill="none" stroke="#7d9bc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polygon points="1284,384 1277,380.2 1277,387.8" fill="#7d9bc4"/>
+<rect x="40" y="668" width="1520" height="24" rx="12" fill="#1a212a" stroke="#2e3745" stroke-width="1"/>
+<line x1="64" y1="674" x2="64" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="112" y1="674" x2="112" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="160" y1="674" x2="160" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="208" y1="674" x2="208" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="256" y1="674" x2="256" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="304" y1="674" x2="304" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="352" y1="674" x2="352" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="400" y1="674" x2="400" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="448" y1="674" x2="448" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="496" y1="674" x2="496" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="544" y1="674" x2="544" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="592" y1="674" x2="592" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="640" y1="674" x2="640" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="688" y1="674" x2="688" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="736" y1="674" x2="736" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="784" y1="674" x2="784" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="832" y1="674" x2="832" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="880" y1="674" x2="880" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="928" y1="674" x2="928" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="976" y1="674" x2="976" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="1024" y1="674" x2="1024" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="1072" y1="674" x2="1072" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="1120" y1="674" x2="1120" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="1168" y1="674" x2="1168" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="1216" y1="674" x2="1216" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="1264" y1="674" x2="1264" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="1312" y1="674" x2="1312" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="1360" y1="674" x2="1360" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="1408" y1="674" x2="1408" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="1456" y1="674" x2="1456" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="1504" y1="674" x2="1504" y2="686" stroke="#6b7788" stroke-width="1" stroke-opacity="0.3"/>
+<line x1="184" y1="660" x2="184" y2="668" stroke="#6b7788" stroke-width="1.5" stroke-opacity="0.7"/>
+<rect x="178" y="673" width="12" height="14" rx="2" fill="#141920" stroke="#6b7788" stroke-width="1"/>
+<line x1="492" y1="660" x2="492" y2="668" stroke="#6b7788" stroke-width="1.5" stroke-opacity="0.7"/>
+<rect x="486" y="673" width="12" height="14" rx="2" fill="#141920" stroke="#6b7788" stroke-width="1"/>
+<line x1="800" y1="660" x2="800" y2="668" stroke="#6b7788" stroke-width="1.5" stroke-opacity="0.7"/>
+<rect x="794" y="673" width="12" height="14" rx="2" fill="#141920" stroke="#6b7788" stroke-width="1"/>
+<line x1="1108" y1="660" x2="1108" y2="668" stroke="#6b7788" stroke-width="1.5" stroke-opacity="0.7"/>
+<rect x="1102" y="673" width="12" height="14" rx="2" fill="#141920" stroke="#6b7788" stroke-width="1"/>
+<line x1="1416" y1="660" x2="1416" y2="668" stroke="#6b7788" stroke-width="1.5" stroke-opacity="0.7"/>
+<rect x="1410" y="673" width="12" height="14" rx="2" fill="#141920" stroke="#6b7788" stroke-width="1"/>
+<text x="48" y="712" class="sm" fill="#94a3b5">conveyor: one application per pass</text>
+<path d="M 1500 636 L 1500 726 L 952 726 L 952 439 L 947 439" fill="none" stroke="#6b7788" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/><polygon points="940,439 947,435.2 947,442.8" fill="#6b7788"/>
+<rect x="980" y="716" width="20" height="20" rx="10" fill="#0c0f13" stroke="#6b7788" stroke-width="1.3"/><text x="990" y="730" class="nm" fill="#6b7788" text-anchor="middle">6</text>
+<rect x="1026" y="712" width="248" height="28" rx="6" fill="#0c0f13"/>
+<text x="1150" y="731" class="sm" fill="#94a3b5" text-anchor="middle">append-only, never overwrite</text>
+<path d="M 40 764 L 71 764" fill="none" stroke="#7d9bc4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><polygon points="78,764 71,760.2 71,767.8" fill="#7d9bc4"/>
+<text x="88" y="768" class="sm" fill="#94a3b5">data flow</text>
+<path d="M 240 764 L 271 764" fill="none" stroke="#6b7788" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/><polygon points="278,764 271,760.2 271,767.8" fill="#6b7788"/>
+<text x="288" y="768" class="sm" fill="#94a3b5">append-only return</text>
+<path d="M 40 792 V 802 A 12 4 0 0 0 64 802 V 792 Z" fill="#1a212a"/>
+<path d="M 40 792 V 802 A 12 4 0 0 0 64 802 V 792" fill="none" stroke="#8693a6" stroke-width="1.5"/>
+<ellipse cx="52" cy="792" rx="12" ry="4" fill="#141920" stroke="#8693a6" stroke-width="1.5"/>
+<text x="76" y="802" class="sm" fill="#94a3b5">data store</text>
+<rect x="240" y="782" width="34" height="20" rx="4" fill="none" stroke="#8693a6" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="286" y="798" class="sm" fill="#94a3b5">filter / gate</text>
+<rect x="440" y="780" width="34" height="24" rx="5" fill="none" stroke="#cf8a62" stroke-width="2.5"/>
+<text x="486" y="798" class="sm" fill="#94a3b5">owner hard gate</text>
+<text x="800" y="856" class="sm" fill="#94a3b5" text-anchor="middle">Co-op Mass Application Factory - static SVG, no JS, no external assets. Every send requires owner approval.</text>
+</svg>

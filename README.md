@@ -12,11 +12,19 @@ Interactive 3D view: [mundaneb3at.github.io/showroom](https://mundaneb3at.github
 
 ## Pilot Architecture
 
+![One folder, 3-layer OS — architecture mental model](docs/diagrams/one-folder-3-layer-os.svg)
+
 - **Scope & boundary:** Windows PowerShell 5.1+ scaffold and three-way updater; deterministic non-overwriting file placement with an explicit, probe-verified security boundary ([Security Model](docs/SECURITY-MODEL.md)).
 - **Verification contract:** Fresh-account idempotency check plus `setup-tutor` boundary probes; see [Pilot Architecture](docs/PILOT-ARCHITECTURE.md).
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/system-architecture-dark.svg">
+  <img alt="System architecture diagram" src="docs/diagrams/system-architecture-light.svg">
+</picture>
+
 ## Deep Docs
 
+- [Deep Research Protocol Lite](docs/DEEP-RESEARCH-PROTOCOL-LITE.md)
 - [Kits Hub (`sim-maker-kit`, `panel-kit`, Learning Harness)](docs/KITS-HUB.md)
 - [Learning Harness — Public Predict-First Study Loop](docs/LEARNING-HARNESS-PUBLIC.md)
 - [Full Reference, Setup & Phase Ladder](docs/REFERENCE.md)

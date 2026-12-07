@@ -82,6 +82,6 @@ Releases are date-tagged (`vYYYY.MM.DD`) at [`mundaneb3at/ai-starter-kit`](https
 
 - [**ai-courier**](https://github.com/mundaneb3at/ai-courier) — quarantined manifest + SHA-256 package gate.
 - [**sim-maker-kit**](https://github.com/mundaneb3at/sim-maker-kit) — offline Learn / Explore / Practice STEM study simulators (Learning Harness companion).
-- [**panel-kit**](https://github.com/mundaneb3at/panel-kit) — manifest-driven Windows terminal status board.
-- [**agent-ops-playbook**](https://github.com/mundaneb3at/agent-ops-playbook) — multi-agent budgets, verification gates, and failure ledger.
+- panel-kit (switchboard) — manifest-driven Windows terminal status board.
+- agent-ops-playbook — multi-agent budgets, verification gates, and failure ledger.
 - **Showroom:** [mundaneb3at.github.io/showroom](https://mundaneb3at.github.io/showroom/)
