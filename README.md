@@ -2,25 +2,56 @@
 
 Setting up a fresh Windows workspace for AI coding tools usually means reinventing folder boundaries and rules from scratch, so this AI-agnostic kit lays down `work/`, `private/`, 21 skills, and 3 tool configs in one script without overwriting your edits.
 
-![AI Starter Kit — Windows workspace layout and setup overview](assets/readme/hero.png)
-
-- **What:** An AI-agnostic Windows starter kit (`mundaneb3at/ai-starter-kit`) for Claude Code, Codex, and OpenCode, paired with the [Learning Harness](https://github.com/mundaneb3at/sim-maker-kit).
-- **How:** `setup.ps1` builds `work/` and sibling `private/`, places rules, 21 skills, and tool configs without overwriting edits; `update-kit.ps1` merges newer releases safely.
-- **Run:** `powershell -NoProfile -File ./setup.ps1 -Tool none -Base ./smoke-base` (expects exit `0`; re-run after editing a file to confirm edits stay intact).
-
-Interactive 3D view: [mundaneb3at.github.io/showroom](https://mundaneb3at.github.io/showroom/)
-
-## Pilot Architecture
-
-![One folder, 3-layer OS — architecture mental model](docs/diagrams/one-folder-3-layer-os.svg)
-
-- **Scope & boundary:** Windows PowerShell 5.1+ scaffold and three-way updater; deterministic non-overwriting file placement with an explicit, probe-verified security boundary ([Security Model](docs/SECURITY-MODEL.md)).
-- **Verification contract:** Fresh-account idempotency check plus `setup-tutor` boundary probes; see [Pilot Architecture](docs/PILOT-ARCHITECTURE.md).
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/system-architecture-dark.svg">
   <img alt="System architecture diagram" src="docs/diagrams/system-architecture-light.svg">
 </picture>
+
+![AI Starter Kit — Windows workspace layout and setup overview](assets/readme/hero.png)
+
+For Claude Code, Codex and OpenCode. Study side: [Learning Harness](docs/LEARNING-HARNESS-PUBLIC.md) (`learning-harness-public`).
+
+<!-- proof-strip:365j -->
+| Proof | Number | Check it yourself |
+|---|---|---|
+| Setup smoke | **exit 0**, 42 files | `setup.ps1 -Tool none -Base .\smoke-base` |
+| Hand edits kept on re-run | **yes** | edit a created file, run setup again |
+| Skills | **21** | `skills/` |
+
+Interactive 3D view: [mundaneb3at.github.io/showroom](https://mundaneb3at.github.io/showroom/)
+
+## Start in 5 minutes
+
+From the kit folder, in PowerShell:
+
+```powershell
+# Try it in a throwaway folder (expects exit 0)
+powershell -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1 -Tool none -Base .\smoke-base
+
+# From a newer kit copy: plan an update (changes nothing without -Apply)
+powershell -NoProfile -ExecutionPolicy Bypass -File .\update-kit.ps1 -Work .\smoke-base\work
+```
+
+Edit a file under `smoke-base\work`, run setup again, and your edit is still there.
+
+## Architecture and mechanisms
+
+| Mechanism | What it does | Where |
+|---|---|---|
+| Workspace boundary | `work\` and a sibling `private\`, plus per-tool configs. How far reads are fenced differs by tool, so probe it | [Security Model](docs/SECURITY-MODEL.md) |
+| Multi-agent control plane | A brief is validated, staged, run in a CLI agent and answered with a receipt (documented pattern) | [Protocol](docs/DEEP-RESEARCH-PROTOCOL-LITE.md) |
+| Deep Research Protocol Lite | Gather, slice, synthesize, verify | [Protocol](docs/DEEP-RESEARCH-PROTOCOL-LITE.md) |
+| ntfy phone ask | An idle lane pushes a go/hold question; no content goes in the push (pattern, needs your own service) | `advanced/tmux-lanes/ARCHITECTURE.md` |
+| panel-kit switchboard | Terminal status board driven by a markdown table (separate kit) | [Kits Hub](docs/KITS-HUB.md) |
+
+## Why these rules exist
+
+| Rule | The failure it stops |
+|---|---|
+| Three-way update that never overwrites your edits | An upgrade silently replacing the rules you tuned |
+| Worker slices under 15 KB | Context overflow that drops evidence without saying so |
+| No automatic push, send, delete or unbudgeted spend | An agent doing something you cannot take back |
+| A different engine checks the result | A well-written answer being accepted as evidence |
 
 ## Deep Docs
 
@@ -32,3 +63,4 @@ Interactive 3D view: [mundaneb3at.github.io/showroom](https://mundaneb3at.github
 - [Security Model ("The Honest Wall")](docs/SECURITY-MODEL.md)
 - [Active AI-Walker & Receipt Playbooks](docs/PLAYBOOKS.md)
 - [Verification & Provenance](docs/VERIFICATION.md#ai-starter-kit)
+- [Scope and verification boundary](docs/PILOT-ARCHITECTURE.md)

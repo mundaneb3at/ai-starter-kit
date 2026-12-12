@@ -25,12 +25,12 @@ These are the contract, the target each kit is brought to. They are not a claim 
 |---|---|---|---|
 | Starter workspace | [ai-starter-kit](https://github.com/mundaneb3at/ai-starter-kit) | `setup.ps1` scaffold, 21 skills, 3 tool configs, safe updater | [REFERENCE.md](REFERENCE.md), [SKILLS.md](SKILLS.md), [SECURITY-MODEL.md](SECURITY-MODEL.md) |
 | Learning Harness (profile pin 2) | learning-harness-public + study skills | Predict first, then check your answer blind; keys stored as salted SHA-256 only | [LEARNING-HARNESS-PUBLIC.md](LEARNING-HARNESS-PUBLIC.md) |
-| Simulators (profile pin 3) | [sim-maker-kit](https://github.com/mundaneb3at/sim-maker-kit) | Offline one-file STEM simulators with Learn, Explore and Practice modes | That repo's README |
+| Simulators (separate repo) | [sim-maker-kit](https://github.com/mundaneb3at/sim-maker-kit) | Offline one-file STEM simulators with Learn, Explore and Practice modes | That repo's README |
 | Agent Harness child | [ai-courier](https://github.com/mundaneb3at/ai-courier) | Gate that checks every manifest and SHA-256 digest before an agent hand-off lands. Folded under the Agent Harness tree; URL unchanged | That repo's README |
 | Agent Harness child | [codex-token-tracker](https://github.com/mundaneb3at/codex-token-tracker) | Terminal report of quota use per model, totals reconciled. Folded under the Agent Harness tree; URL unchanged | That repo's README |
 | Agent Harness child | panel-kit (switchboard) | Dependency-free PowerShell status board: describe checks in a markdown table, print a cockpit view on demand | That repo's README |
 
-Profile pin order (Roster C): AI-Starter-Kit, learning-harness-public (includes sim-maker-kit), session-backbone, brain-index, coach-cue-engine. Each links the [3D showroom](https://mundaneb3at.github.io/showroom/).
+Profile pin order (Roster C): AI-Starter-Kit, learning-harness-public, session-backbone, brain-index, coach-cue-engine. Each links the [3D showroom](https://mundaneb3at.github.io/showroom/).
 
 ## 3. Pick a kit in one step
 
