@@ -14,9 +14,10 @@ For Claude Code, Codex and OpenCode. Study side: [Learning Harness](docs/LEARNIN
 <!-- proof-strip:365j -->
 | Proof | Number | Check it yourself |
 |---|---|---|
-| Setup smoke | **exit 0**, 42 files | `setup.ps1 -Tool none -Base .\smoke-base` |
+| Setup smoke | **exit 0**, 43 files | `setup.ps1 -Tool none -Base .\smoke-base` |
 | Hand edits kept on re-run | **yes** | edit a created file, run setup again |
 | Skills | **21** | `skills/` |
+| Hook tests | **16 passed**, 0 failed | `powershell -NoProfile -File tests\hooks.tests.ps1` |
 
 Interactive 3D view: [mundaneb3at.github.io/showroom](https://mundaneb3at.github.io/showroom/)
 
@@ -52,6 +53,10 @@ Edit a file under `smoke-base\work`, run setup again, and your edit is still the
 | Worker slices under 15 KB | Context overflow that drops evidence without saying so |
 | No automatic push, send, delete or unbudgeted spend | An agent doing something you cannot take back |
 | A different engine checks the result | A well-written answer being accepted as evidence |
+
+## How this was built
+
+Written with AI coding agents under my direction: I chose what to build, and nothing is published without my review. Don't take this README's word for a result: rerun the checks above, and see [Verification & Provenance](docs/VERIFICATION.md#ai-starter-kit) for what is verified, what is pending and the known limits.
 
 ## Deep Docs
 
